@@ -1,0 +1,63 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1a2327;
+  --muted: #546e7a;
+  --accent: #2aa198;
+  --card: #f5f7f8;
+  --border: #e2e8ea;
+  --maxw: 760px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a2327;
+    --fg: #eeffff;
+    --muted: #8aa1ab;
+    --accent: #80cbc4;
+    --card: #222d33;
+    --border: #2f3d44;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 32px 20px 80px; }
+header.site {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand .logo {
+  width: 40px; height: 40px; border-radius: 9px;
+  background: linear-gradient(160deg, #32444b, #18211f);
+  display: grid; place-items: center; color: var(--accent); font-size: 20px;
+}
+.brand h1 { margin: 0; font-size: 19px; font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .5px; }
+.brand .tag { margin: 0; font-size: 12px; color: var(--muted); }
+nav.top a { color: var(--muted); text-decoration: none; margin-right: 14px; font-size: 14px; }
+nav.top a:hover, nav.top a.active { color: var(--accent); }
+.langpick {
+  background: var(--card); color: var(--fg); border: 1px solid var(--border);
+  border-radius: 8px; padding: 6px 10px; font-size: 13px;
+}
+h2.page-title { font-size: 28px; margin: 32px 0 6px; }
+.updated { color: var(--muted); font-size: 13px; margin: 0 0 24px; }
+.intro { font-size: 17px; color: var(--fg); }
+section.block { margin-top: 26px; }
+section.block h3 { font-size: 18px; margin: 0 0 6px; }
+section.block p { margin: 0; color: var(--fg); white-space: pre-wrap; }
+.cards { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; margin-top: 28px; }
+@media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+.card {
+  display: block; padding: 20px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--card); text-decoration: none; color: var(--fg); transition: border-color .15s;
+}
+.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 8px; color: var(--accent); }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+footer.site { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+footer.site a { color: var(--accent); }
