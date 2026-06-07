@@ -52,7 +52,7 @@ window.LEGAL = {
         },
         {
           "h": "Contact",
-          "p": "Questions about privacy? Email us at support@volossoftware.dev."
+          "p": "Questions about privacy? Email us at volossoftware@icloud.com."
         }
       ]
     },
@@ -94,13 +94,13 @@ window.LEGAL = {
         },
         {
           "h": "Contact",
-          "p": "Questions about these terms? Email us at support@volossoftware.dev."
+          "p": "Questions about these terms? Email us at volossoftware@icloud.com."
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "Support: support@volossoftware.dev"
+      "support": "Support: volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "Secure tokens for AI devs",
@@ -162,7 +162,7 @@ window.LEGAL = {
         },
         {
           "h": "Контакт",
-          "p": "Маєте запитання щодо конфіденційності? Напишіть нам на support@volossoftware.dev."
+          "p": "Маєте запитання щодо конфіденційності? Напишіть нам на volossoftware@icloud.com."
         }
       ]
     },
@@ -204,13 +204,13 @@ window.LEGAL = {
         },
         {
           "h": "Контакт",
-          "p": "Маєте запитання щодо цих умов? Напишіть нам на support@volossoftware.dev."
+          "p": "Маєте запитання щодо цих умов? Напишіть нам на volossoftware@icloud.com."
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "Підтримка: support@volossoftware.dev"
+      "support": "Підтримка: volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "Безпечні токени для ШІ",
@@ -272,7 +272,7 @@ window.LEGAL = {
         },
         {
           "h": "Контакты",
-          "p": "Вопросы о конфиденциальности? Напишите нам на support@volossoftware.dev."
+          "p": "Вопросы о конфиденциальности? Напишите нам на volossoftware@icloud.com."
         }
       ]
     },
@@ -314,13 +314,13 @@ window.LEGAL = {
         },
         {
           "h": "Контакты",
-          "p": "Вопросы об этих условиях? Напишите нам на support@volossoftware.dev."
+          "p": "Вопросы об этих условиях? Напишите нам на volossoftware@icloud.com."
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "Поддержка: support@volossoftware.dev"
+      "support": "Поддержка: volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "Токены для AI-разработчиков",
@@ -382,7 +382,7 @@ window.LEGAL = {
         },
         {
           "h": "お問い合わせ",
-          "p": "プライバシーに関するご質問は support@volossoftware.dev までメールでお問い合わせください。"
+          "p": "プライバシーに関するご質問は volossoftware@icloud.com までメールでお問い合わせください。"
         }
       ]
     },
@@ -424,13 +424,13 @@ window.LEGAL = {
         },
         {
           "h": "お問い合わせ",
-          "p": "本規約に関するご質問は support@volossoftware.dev までメールでお問い合わせください。"
+          "p": "本規約に関するご質問は volossoftware@icloud.com までメールでお問い合わせください。"
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "サポート: support@volossoftware.dev"
+      "support": "サポート: volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "AI開発者向けの安全なトークン",
@@ -492,7 +492,7 @@ window.LEGAL = {
         },
         {
           "h": "联系我们",
-          "p": "对隐私有疑问？请发送电子邮件至 support@volossoftware.dev。"
+          "p": "对隐私有疑问？请发送电子邮件至 volossoftware@icloud.com。"
         }
       ]
     },
@@ -534,13 +534,13 @@ window.LEGAL = {
         },
         {
           "h": "联系我们",
-          "p": "对本条款有疑问？请发送电子邮件至 support@volossoftware.dev。"
+          "p": "对本条款有疑问？请发送电子邮件至 volossoftware@icloud.com。"
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "支持：support@volossoftware.dev"
+      "support": "支持：volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "面向 AI 开发者的安全令牌",
@@ -602,7 +602,7 @@ window.LEGAL = {
         },
         {
           "h": "Contacto",
-          "p": "¿Tienes preguntas sobre privacidad? Escríbenos a support@volossoftware.dev."
+          "p": "¿Tienes preguntas sobre privacidad? Escríbenos a volossoftware@icloud.com."
         }
       ]
     },
@@ -644,13 +644,13 @@ window.LEGAL = {
         },
         {
           "h": "Contacto",
-          "p": "¿Tienes preguntas sobre estos términos? Escríbenos a support@volossoftware.dev."
+          "p": "¿Tienes preguntas sobre estos términos? Escríbenos a volossoftware@icloud.com."
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "Soporte: support@volossoftware.dev"
+      "support": "Soporte: volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "Tokens seguros para devs IA",
@@ -712,7 +712,7 @@ window.LEGAL = {
         },
         {
           "h": "संपर्क",
-          "p": "गोपनीयता के बारे में प्रश्न? हमें support@volossoftware.dev पर ईमेल करें।"
+          "p": "गोपनीयता के बारे में प्रश्न? हमें volossoftware@icloud.com पर ईमेल करें।"
         }
       ]
     },
@@ -754,13 +754,13 @@ window.LEGAL = {
         },
         {
           "h": "संपर्क",
-          "p": "इन शर्तों के बारे में प्रश्न? हमें support@volossoftware.dev पर ईमेल करें।"
+          "p": "इन शर्तों के बारे में प्रश्न? हमें volossoftware@icloud.com पर ईमेल करें।"
         }
       ]
     },
     "footer": {
       "copyright": "© 2026 Volos Software Development",
-      "support": "सहायता: support@volossoftware.dev"
+      "support": "सहायता: volossoftware@icloud.com"
     },
     "appstore": {
       "subtitle": "AI डेवलपर्स हेतु सुरक्षित टोकन",

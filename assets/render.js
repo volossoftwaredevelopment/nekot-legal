@@ -35,7 +35,9 @@
     // header
     var header = el("header", "site");
     var brand = el("div", "brand");
-    var logo = el("div", "logo", "🔑");
+    var logo = el("img", "logo");
+    logo.src = "assets/cat.png";
+    logo.alt = "NEKOT";
     var btext = el("div");
     btext.appendChild(el("h1", null, d.brand));
     btext.appendChild(el("p", "tag", d.tagline));
